@@ -24,4 +24,5 @@ expect output:
 
 ## Functions
 - create_suspects: simply creates the names, jobs, and statements of the suspects.
-- 
+- display_suspects: displays the job, statement and name of each suspect.
+- victim_statement: displays the victim's statement. 
