@@ -1,4 +1,4 @@
-# Group 04- COMP1110- Diamond Mystery
+# Group 18- COMP1110- Diamond Mystery
 
 # Team members
 -Merilin Reyes
