@@ -40,3 +40,6 @@ expect output:
 - get_player_choice: Asks the player to enter the name of the person they think stole the necklace.
 - check_answer: Checks whether the player's answer matches the correct culprit.
 - display_result: Displays whether the player solved the mystery or chose the wrong suspect.
+- create_clues: Creates the list of clues found in the hotel. Each clue points to one suspect.
+- display_clues: Displays all the clues for the player to examine.
+- get_clues_for_suspect: Returns only the clues that point to a specific suspect.
