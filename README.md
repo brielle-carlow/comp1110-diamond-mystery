@@ -13,25 +13,33 @@ The game introduces the player to three suspects, their jobs, and their statemen
 
 The goal is to identify the correct culprit, Merilin.
 
-How to play:
-1. Run the program.
-2. Read the victim's statement and review the suspects.
-3. Examine the clues provided.
-4. Enter the name of the person you believe stole the diamond necklace.
-5. The game will tell you whether your answer is correct.
+How to Play:
+1. Read Sarah's statement about when she last saw her necklace.
+2. Review the three suspects and their statements.
+3. Read the clues discovered around the hotel.
+4. Enter the name of the suspect you believe stole the necklace.
+5. If your first answer is incorrect, you will receive another clue and get one more chance to solve the mystery.
+
+The player wins by correctly identifying the hotel manager, Merilin, as the thief.
+
+## Suspects
+The game includes three suspects:
+
+- **Merilin:** Hotel manager who claims she was busy working in her office.
+- **Brielle:** Hotel guest who claims she was relaxing by the pool.
+- **Mehak:** Security guard who claims she was patrolling the hotel lobby.
    
 An example would be:
-User input:
-- the culprit: Brielle
+If the player correctly identifies Merilin as the thief, the game displays:
+Congratulations! You solved the mystery!
 
-expect output:
-- CASE UNSOLVED. Sorry! That is not the correct suspect. You accused the wrong person.
+If the payer guesses incorrectly the first time, the game displays:
+Wrong suspect try again. Here is another clue: A witness saw the hotel manager in the elevator.
+Who do you think stole the necklace?
 
-User input:
-- the culprit: Merilin
-
-expect output:
-- Congratulations! You solved the mystery!
+If the player guesses incorrectly twice, the game displays:
+CASE STILL UNSOLVED. Sorry! You accused the wrong person.
+The game then reveals the correct suspect.
 
 ## Functions
 - create_suspects: simply creates the names, jobs, and statements of the suspects.
