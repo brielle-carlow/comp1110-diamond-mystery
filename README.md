@@ -13,7 +13,7 @@ The game introduces the player to three suspects, their jobs, and their statemen
 
 The goal is to identify the correct culprit, Merilin.
 
-How to Play:
+# How to Play:
 1. Read Sarah's statement about when she last saw her necklace.
 2. Review the three suspects and their statements.
 3. Read the clues discovered around the hotel.
@@ -29,7 +29,7 @@ The game includes three suspects:
 - **Brielle:** Hotel guest who claims she was relaxing by the pool.
 - **Mehak:** Security guard who claims she was patrolling the hotel lobby.
    
-An example would be:
+# An example would be:
 If the player correctly identifies Merilin as the thief, the game displays:
 Congratulations! You solved the mystery!
 
