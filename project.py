@@ -14,13 +14,18 @@ def check_answer(player_choice, correct_suspect):
 def display_result(is_correct, correct_suspect):
     """
     Display whether the player solved the mystery.
-    """
+    """ 
+    if is_correct:
+        print("Congratulations! You solved the mystery!")
+    else: 
+      print("Wrong suspect try again. Here is another clue: A witness saw the hotel manager in the elevator.")
+    get_player_choice()
     if is_correct:
         print("Congratulations! You solved the mystery!")
     else:
-        print("CASE UNSOLVED. Sorry! That is not the correct suspect. You accused the wrong person.")
-        print("The necklace was stolen by", correct_suspect)
-
+        print("CASE STILL UNSOLVED. Sorry! You accused the wrong person.")
+    
+        
 def main():
     """
     Run the necklace mystery game.
