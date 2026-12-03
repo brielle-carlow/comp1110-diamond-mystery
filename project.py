@@ -9,7 +9,7 @@ def check_answer(player_choice, correct_suspect):
     """
     Check whether the player's chosen suspect is correct.
     """
-    return play_choice.strip().lower()==correct_suspect.strip().lower()
+    return player_choice.strip().lower()==correct_suspect.strip().lower()
 
 def display_result(is_correct, correct_suspect):
     """
