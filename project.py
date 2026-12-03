@@ -35,9 +35,9 @@ def main():
 #merilin
 def create_suspects():
     """Creates a list of suspects with their names, jobs, and statements."""
-    merilin = Suspect("Merilin", "hotel manager", "I was busy all day in my office doing paper work.")
-    brielle = Suspect("Brielle", "guest", "I was relaxing by the pool while I waited for Sarah to return.")
-    mehak = Suspect("Mehak", "security", "I was patrolling around the lobby, I greeted sarah on her way out and when she returned.")
+    merilin = Suspect("Merilin", "Hotel manager", "I was busy all day in my office doing paper work.")
+    brielle = Suspect("Brielle", "Guest", "I was relaxing by the pool while I waited for Sarah to return.")
+    mehak = Suspect("Mehak", "Security", "I was patrolling around the lobby, I greeted sarah on her way out and when she returned.")
     return [merilin, brielle, mehak]
 
 def display_suspects(suspects):
@@ -87,12 +87,17 @@ def check_answer(player_choice, correct_suspect):
 def display_result(is_correct, correct_suspect):
     """
     Display whether the player solved the mystery.
-    """
+    """ 
     if is_correct:
         print("Congratulations! You solved the mystery!")
     else:
-        print("CASE UNSOLVED. Sorry! That is not the correct suspect. You accused the wrong person.")
-        print("The necklace was stolen by", correct_suspect)
+        print("Wrong suspect try again. Here is another clue: A witness saw the hotel manager in the elevator.")
+        second_choice = input ("Who do you think stole the necklace?")
+        if check_answer(second_choice, correct_suspect):
+            print("Congratulations! You solved the mystery!")
+        else:
+            print("CASE STILL UNSOLVED. Sorry! You accused the wrong person.")
+            print("The necklace was stolen by", correct_suspect)
 
 if __name__ == "__main__":
     main()
