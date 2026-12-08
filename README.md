@@ -42,12 +42,17 @@ CASE STILL UNSOLVED. Sorry! You accused the wrong person.
 The game then reveals the correct suspect.
 
 ## Functions
+Merilin: 
 - create_suspects: simply creates the names, jobs, and statements of the suspects.
 - display_suspects: displays the job, statement and name of each suspect.
 - victim_statement: displays the victim's statement.
+
+Brielle:
 - get_player_choice: Asks the player to enter the name of the person they think stole the necklace.
 - check_answer: Checks whether the player's answer matches the correct culprit.
 - display_result: Displays whether the player solved the mystery or chose the wrong suspect.
+
+Mehak:
 - create_clues: Creates the list of clues found in the hotel. Each clue points to one suspect.
 - display_clues: Displays all the clues for the player to examine.
 - get_clues_for_suspect: Returns only the clues that point to a specific suspect.
